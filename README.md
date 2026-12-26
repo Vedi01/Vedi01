@@ -17,7 +17,7 @@ Kanpur Institute of Technology | 2024–2028
 
 ## Projects
 - **SpaceStress AI** — Computational Biology Project
-- **JalRakshak AI** — AI-Based Water Monitoring Concept
+- **JalRakshak AI** — AI-Based Water Monitoring System
 
 ## Technical Skills
 - Molecular Biology and Microbiological Techniques
