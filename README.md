@@ -3,7 +3,7 @@
 
 <br>
 
-<h2 align="center">About Me</h2>
+<h1 align="center">👤 About Me</h1>
 
 <p align="center">
 Driven by curiosity and a desire to understand how things work, I explore the intersection of science, technology and innovation.
@@ -19,9 +19,7 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 
 <br>
 
-<sub>01 / EXPLORATION</sub>
-
-## Areas of Interest
+# 🔭 Areas of Interest
 
 <table align="center">
 <tr>
@@ -62,9 +60,7 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 
 <br>
 
-<sub>02 / INNOVATION</sub>
-
-## Featured Projects
+# 🚀 Featured Projects
 
 ### SpaceStress AI
 
@@ -88,36 +84,30 @@ AI-assisted campus water monitoring and responsible water conservation.
 
 <br>
 
-<sub>03 / TECHNOLOGY</sub>
-
-## Technical Toolkit
+# ⚙️ Technical Toolkit
 
 Python · Linux · Git · GitHub · AWS · HTML · CSS · VS Code
 
 <br>
 
-<sub>04 / BACKGROUND</sub>
-
-## Education & Experience
+# 🎓 Education & Experience
 
 **B.Tech in Biotechnology**
 
 Kanpur Institute of Technology | 2024–2028
 
-**Industrial Training**
+### Industrial Training
 
 - Cathstha Pharmaceutical
 - Goodness Nature
 
-**Research & Practical Exposure**
+### Research & Practical Exposure
 
 Molecular Biology · PCR · Microbiology · Bioinformatics
 
 <br>
 
-<sub>05 / LEARNING</sub>
-
-## Currently Exploring
+# 🧠 Currently Exploring
 
 - Machine Learning & Scientific Computing
 - Space Biology & Open Science
@@ -125,9 +115,7 @@ Molecular Biology · PCR · Microbiology · Bioinformatics
 
 <br>
 
-<sub>06 / ACTIVITY</sub>
-
-## GitHub Activity
+# 📊 GitHub Activity
 
 <p align="center">
 <a href="https://github.com/Vedi01">
@@ -137,9 +125,7 @@ View my GitHub activity
 
 <br>
 
-<sub>07 / CONNECTION</sub>
-
-## Connect
+# 🔗 Connect
 
 <p align="center">
 <a href="https://github.com/Vedi01">GitHub</a>
