@@ -16,7 +16,11 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 </p>
 
 <br>
-<h2 align="center">Areas of Interest</h1>
+
+<p align="center">
+<img src="./areas-heading.svg" width="100%" alt="Areas of Interest">
+</p>
+
 
 <table align="center" width="100%">
 <tr>
@@ -57,7 +61,11 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 
 <br>
 
-<h2 align="center">Featured Projects</h1>
+
+<p align="center">
+<img src="./projects-heading.svg" width="100%" alt="Featured Projects">
+</p>
+
 
 <table align="center">
 <tr>
