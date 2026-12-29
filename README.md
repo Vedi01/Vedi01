@@ -1,6 +1,8 @@
 
 <img src="./introduction.svg" width="100%" alt="ARUN BEDI">
 
+<br>
+
 <h2 align="center">About Me</h2>
 
 <p align="center">
@@ -17,12 +19,11 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 
 <br>
 
-<p align="center">
-<img src="./areas-heading.svg" width="100%" alt="Areas of Interest">
-</p>
+<sub>01 / EXPLORATION</sub>
 
+## Areas of Interest
 
-<table align="center" width="100%">
+<table align="center">
 <tr>
 <td align="center" width="33%">
 <img src="./ai.svg" width="65"><br>
@@ -41,17 +42,17 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 </td>
 </tr>
 <tr>
-<td align="center" width="33%">
+<td align="center">
 <img src="./cloud.svg" width="65"><br>
 <b>Cloud Computing</b><br>
 <sub>Cloud Infrastructure</sub>
 </td>
-<td align="center" width="33%">
+<td align="center">
 <img src="./code.svg" width="65"><br>
 <b>Software Development</b><br>
 <sub>Programming & Web Technologies</sub>
 </td>
-<td align="center" width="33%">
+<td align="center">
 <img src="./biotech.svg" width="65"><br>
 <b>Biotechnology</b><br>
 <sub>Genetics & Bioinformatics</sub>
@@ -61,33 +62,87 @@ Currently pursuing a B.Tech in Biotechnology while independently exploring emerg
 
 <br>
 
+<sub>02 / INNOVATION</sub>
 
-<p align="center">
-<img src="./projects-heading.svg" width="100%" alt="Featured Projects">
-</p>
+## Featured Projects
 
+### SpaceStress AI
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-<h3>SpaceStress AI</h3>
 <sub>Research Project · In Development</sub>
-<p>Exploring biological stress responses under spaceflight conditions using artificial intelligence.</p>
-<sub>Space Biology · AI · Bioinformatics</sub>
-</td>
-<td align="center" width="50%">
-<h3>JalRakshak AI</h3>
+
+Exploring biological stress responses under spaceflight conditions using artificial intelligence.
+
+**Space Biology · Machine Learning · Bioinformatics**
+
+---
+
+### JalRakshak AI
+
 <sub>Sustainability · Concept Prototype</sub>
-<p>AI-assisted campus water monitoring and responsible water conservation.</p>
-<sub>AI · Sustainability · Web Development</sub>
-</td>
-</tr>
-</table>
+
+AI-assisted campus water monitoring and responsible water conservation.
+
+**Artificial Intelligence · Sustainability · Web Development**
+
+[Explore my repositories](https://github.com/Vedi01?tab=repositories)
+
+<br>
+
+<sub>03 / TECHNOLOGY</sub>
+
+## Technical Toolkit
+
+Python · Linux · Git · GitHub · AWS · HTML · CSS · VS Code
+
+<br>
+
+<sub>04 / BACKGROUND</sub>
+
+## Education & Experience
+
+**B.Tech in Biotechnology**
+
+Kanpur Institute of Technology | 2024–2028
+
+**Industrial Training**
+
+- Cathstha Pharmaceutical
+- Goodness Nature
+
+**Research & Practical Exposure**
+
+Molecular Biology · PCR · Microbiology · Bioinformatics
+
+<br>
+
+<sub>05 / LEARNING</sub>
+
+## Currently Exploring
+
+- Machine Learning & Scientific Computing
+- Space Biology & Open Science
+- Cloud Computing & Cybersecurity
+
+<br>
+
+<sub>06 / ACTIVITY</sub>
+
+## GitHub Activity
 
 <p align="center">
-<a href="https://github.com/Vedi01?tab=repositories">
-Explore my repositories
+<a href="https://github.com/Vedi01">
+View my GitHub activity
 </a>
 </p>
 
 <br>
+
+<sub>07 / CONNECTION</sub>
+
+## Connect
+
+<p align="center">
+<a href="https://github.com/Vedi01">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/arun-bedi-a7b45a35a/">LinkedIn</a>
+</p>
