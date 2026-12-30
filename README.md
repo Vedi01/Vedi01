@@ -127,4 +127,10 @@ View my GitHub activity
 
 ## 🔗 Connect
 
-<p align="center"><a href="https://github.com/Vedi01">GitHub</a> &nbsp;·&nbsp; <a href="mailto:arunvedi009@gmail.com">Gmail</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arun-bedi-a7b45a35a">LinkedIn</a></p>
+<p align="center">
+<a href="https://github.com/Vedi01">GitHub</a>
+&nbsp; • &nbsp;
+<a href="https://mail.google.com/mail/u/0/?view=cm&amp;fs=1&amp;to=arunvedi009@gmail.com">Gmail</a>
+&nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/arun-bedi-a7b45a35a">LinkedIn</a>
+</p>
