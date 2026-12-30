@@ -103,10 +103,10 @@ Kanpur Institute of Technology | 2024–2028
 
 ### Research & Practical Exposure
 
-Molecular Biology · PCR · Microbiology · Bioinformatics
-
-<br>
-
+- Molecular Biology · PCR · Microbiology · Bioinformatics
+- 5-Day Hands-on Workshop in Molecular Biology
+- International Conference (TAMISD) — Volunteer
+- Review Paper: Integrating Polygenic Risk Scores and Pharmacogenomics Using Machine Learning for Personalized Disease Prevention
 # 🧠 Currently Exploring
 
 - Machine Learning & Scientific Computing
@@ -125,10 +125,6 @@ View my GitHub activity
 
 <br>
 
-# 🔗 Connect
+## 🔗 Connect
 
-<p align="center">
-<a href="https://github.com/Vedi01">GitHub</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/arun-bedi-a7b45a35a/">LinkedIn</a>
-</p>
+<p align="center"><a href="https://github.com/Vedi01">GitHub</a> &nbsp;·&nbsp; <a href="mailto:arunvedi009@gmail.com">Gmail</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arun-bedi-a7b45a35a">LinkedIn</a></p>
